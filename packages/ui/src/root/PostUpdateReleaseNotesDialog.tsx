@@ -1,8 +1,9 @@
+// Modified by the ArtArk fork to update product branding.
 import type { PostUpdateReleaseNotesPayload } from "@zcode/shared";
 import { MessageResponse } from "@/components/ai-elements/message.js";
 import { Button } from "@/components/ui/button.js";
 import { cn } from "@/components/lib/utils.js";
-import { GlmMonochromeIcon } from "@/components/ui/GlmMonochromeIcon.js";
+import { ZCodeAppLogo } from "@/components/mobile-ui/ZCodeAppLogo.js";
 import {
   Dialog,
   DialogContent,
@@ -49,7 +50,7 @@ export function PostUpdateReleaseNotesDialog({
       >
         <div className="flex flex-col px-8 py-6">
           <div className="flex min-w-0 shrink-0 items-center gap-2.5">
-            <GlmMonochromeIcon className="size-5 shrink-0" alt="ZCode" />
+            <ZCodeAppLogo className="size-5" />
             <div className="min-w-0 flex-1">
               <DialogTitle className="text-lg leading-snug tracking-tight text-foreground">
                 {dialogHeading}

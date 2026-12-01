@@ -1,3 +1,4 @@
+// Modified by the ArtArk fork to update product branding.
 import type { ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import { LucideProvider } from "lucide-react";
@@ -110,7 +111,7 @@ function logout(): void {
 
 async function renderManage(locale: "zh-CN" | "en-US"): Promise<void> {
   document.documentElement.lang = locale;
-  document.title = locale === "zh-CN" ? "我的分享 · ZCode" : "My shares · ZCode";
+  document.title = locale === "zh-CN" ? "我的分享 · ArtArk" : "My shares · ArtArk";
   const client = mockMode
     ? new (
         await import("../../web/src/share-manage/mockConversationShareManageClient.js")
@@ -131,7 +132,7 @@ async function renderManage(locale: "zh-CN" | "en-US"): Promise<void> {
 async function renderShare(): Promise<void> {
   const locale = resolveConversationShareRouteLocale(window.location.pathname);
   document.documentElement.lang = locale;
-  document.title = locale === "zh-CN" ? "ZCode 会话分享" : "ZCode Conversation Share";
+  document.title = locale === "zh-CN" ? "ArtArk 会话分享" : "ArtArk Conversation Share";
 
   const shareCode = resolveConversationShareCodeFromPath(window.location.pathname);
   if (!shareCode) {

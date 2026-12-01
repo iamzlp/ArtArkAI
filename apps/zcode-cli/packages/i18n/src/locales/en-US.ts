@@ -1,3 +1,4 @@
+// Modified by the ArtArk fork to update product branding.
 import type { ZCodeCopy } from "../types.js";
 
 export const enUS: ZCodeCopy = {
@@ -7,7 +8,7 @@ export const enUS: ZCodeCopy = {
       localeUnsupported: (value) =>
         `Unsupported --locale value: ${value}. Supported locales: en-US, zh-CN, auto.`,
     },
-    help: (version) => `zcode ${version}
+    help: (version) => `ArtArk ${version}
 
 Usage:
   zcode [command] [options]
@@ -295,7 +296,7 @@ Slash Commands:
     },
     terminal: {
       requiresInteractive: "TUI requires an interactive terminal.",
-      starting: "Starting ZCode... Ctrl+C to exit",
+      starting: "Starting ArtArk... Ctrl+C to exit",
     },
     transcript: {
       compact: {

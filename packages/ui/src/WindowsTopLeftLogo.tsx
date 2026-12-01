@@ -1,3 +1,4 @@
+// Modified by the ArtArk fork to update product branding.
 import { cn } from "@/components/lib/utils.js";
 import { ZCodeStartupLogoBadge } from "@/root/RootStartupLoading.js";
 
@@ -18,7 +19,7 @@ export function WindowsTopLeftLogo({
     >
       <span
         role="img"
-        aria-label="ZCode"
+        aria-label="ArtArk"
         data-testid="settings-logo"
         className={cn(
           "pointer-events-none flex size-5 items-center justify-center select-none",
